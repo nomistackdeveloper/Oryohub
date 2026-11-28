@@ -2,6 +2,11 @@
    OryoHub Global Stylesheet (assets/css/style.css)
    ========================================================================== */
 
+.logo img {
+  height: 48px; /* Adjust this number until it looks right */
+  width: auto;
+}
+
 :root {
   --brand-primary: #4f46e5;
   --brand-primary-hover: #4338ca;
