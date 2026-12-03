@@ -74,14 +74,14 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
       <!-- Brand + Home Link -->
       <a href="https://oryohub.com" class="flex items-center gap-2.5 group focus:outline-none">
-        <div class="w-9 h-9 rounded-xl bg-slate-900 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 flex items-center justify-center p-1.5 shadow-sm group-hover:scale-105 transition-transform">
-          <img
-            src="../../assets/images/logo.svg"
-            alt="OryoHub Logo"
-            class="w-auto h-20 object-contain"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
-          />
-          <svg style="display:none" class="w-full h-full" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <img
+          src="../../assets/images/logo.svg"
+          alt="OryoHub Logo"
+          class="h-14 w-auto object-contain transition-transform group-hover:scale-105"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <div style="display:none" class="w-9 h-9 rounded-xl bg-slate-900 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700 items-center justify-center p-1.5 shadow-sm">
+          <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
               <linearGradient id="oryoGradPdf" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#38bdf8"/>
@@ -94,8 +94,7 @@
           </svg>
         </div>
         <div class="leading-tight">
-          <span class="text-base sm:text-lg font-extrabold tracking-tight bg-gradient-to-r from-sky-500 via-blue-600 to-violet-600 bg-clip-text text-transparent">OryoHub</span>
-          <span class="hidden sm:inline-block text-xs font-medium text-slate-400 dark:text-slate-500 ml-1.5">/ Image to PDF</span>
+          <span class="hidden sm:inline-block text-xs font-medium text-slate-400 dark:text-slate-500">/ Image to PDF</span>
         </div>
       </a>
 
