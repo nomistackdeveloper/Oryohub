@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
-  <title>OrioHub PDF Editor – Free Online Multi-Page PDF Editor, Text &amp; Image Tool</title>
-  <meta name="description" content="Edit PDF files free online with OrioHub PDF Editor (pdf-editor.oriohub.com). Add or edit text, whiteout old text, insert, crop &amp; custom-resize images, and manage multi-page PDFs right in your browser with 100% privacy." />
-  <meta name="keywords" content="OrioHub PDF Editor, free online PDF editor, edit PDF text online, add image to PDF, crop image in PDF, multi-page PDF editor, browser PDF editor, pdf-editor.oriohub.com" />
-  <meta name="author" content="OrioHub" />
+  <title>OryoHub PDF Editor – Free Online Multi-Page PDF Editor, Text &amp; Image Tool</title>
+  <meta name="description" content="Edit PDF files free online with OryoHub PDF Editor. Add or edit text, whiteout old text, insert, crop &amp; custom-resize images, and manage multi-page PDFs right in your browser with 100% privacy." />
+  <meta name="keywords" content="OryoHub PDF Editor, free online PDF editor, edit PDF text online, add image to PDF, crop image in PDF, multi-page PDF editor, browser PDF editor, oryohub" />
+  <meta name="author" content="OryoHub" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://pdf-editor.oriohub.com/" />
+  <link rel="canonical" href="https://oryohub.com/pdf-editor/" />
+  <link rel="icon" href="assets/images/icon.png" type="image/png" />
 
   <!-- Google AdSense Account & Auto Ads Script (Replace ca-pub-XXXXXXXXXXXXXXXX with your real Publisher ID) -->
   <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXXXXXXXX" />
@@ -16,18 +17,15 @@
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="OrioHub PDF Editor" />
-  <meta property="og:title" content="OrioHub PDF Editor – Free Online Multi-Page PDF Editor" />
+  <meta property="og:site_name" content="OryoHub PDF Editor" />
+  <meta property="og:title" content="OryoHub PDF Editor – Free Online Multi-Page PDF Editor" />
   <meta property="og:description" content="Add text, whiteout old text, insert, crop &amp; resize images freely, and manage multi-page PDFs directly in your browser. Fast, private, and 100% free." />
-  <meta property="og:url" content="https://pdf-editor.oriohub.com/" />
+  <meta property="og:url" content="https://oryohub.com/pdf-editor/" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="OrioHub PDF Editor – Free Online Multi-Page PDF Editor" />
+  <meta name="twitter:title" content="OryoHub PDF Editor – Free Online Multi-Page PDF Editor" />
   <meta name="twitter:description" content="Edit PDFs in your browser with zero uploads. Add text, crop &amp; custom-resize images, whiteout text, and organize multi-page PDFs." />
-
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 7h10l5 5v13a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z' fill='none' stroke='white' stroke-width='2.2'/%3E%3Cpath d='M18 7v6h6' fill='none' stroke='white' stroke-width='2.2'/%3E%3C/svg%3E" />
 
   <!-- Structured Data: SoftwareApplication + FAQPage -->
   <script type="application/ld+json">
@@ -36,8 +34,8 @@
     "@graph": [
       {
         "@type": "SoftwareApplication",
-        "name": "OrioHub PDF Editor",
-        "url": "https://pdf-editor.oriohub.com/",
+        "name": "OryoHub PDF Editor",
+        "url": "https://oryohub.com/pdf-editor/",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web Browser (Windows, macOS, Linux, iOS, Android)",
         "offers": {
@@ -48,8 +46,8 @@
         "description": "Free browser-based multi-page PDF editor to add and edit text, whiteout old text, insert, crop, and freely resize images, and reorder or merge PDF pages locally.",
         "publisher": {
           "@type": "Organization",
-          "name": "OrioHub",
-          "url": "https://oriohub.com"
+          "name": "OryoHub",
+          "url": "https://oryohub.com"
         }
       },
       {
@@ -57,10 +55,10 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is OrioHub PDF Editor completely free and private?",
+            "name": "Is OryoHub PDF Editor completely free and private?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. OrioHub PDF Editor runs 100% locally inside your web browser. Your PDF files and images are never uploaded to any external server."
+              "text": "Yes. OryoHub PDF Editor runs 100% locally inside your web browser. Your PDF files and images are never uploaded to any external server."
             }
           },
           {
@@ -73,10 +71,10 @@
           },
           {
             "@type": "Question",
-            "name": "Does OrioHub PDF Editor work on mobile phones and tablets?",
+            "name": "Does OryoHub PDF Editor work on mobile phones and tablets?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. OrioHub PDF Editor renders crisp high-DPI PDF pages on mobile screens with pinch-to-zoom, button-controlled positioning, and dedicated resize and crop tools."
+              "text": "Yes. OryoHub PDF Editor renders crisp high-DPI PDF pages on mobile screens with pinch-to-zoom, button-controlled positioning, and dedicated resize and crop tools."
             }
           }
         ]
@@ -85,8 +83,9 @@
   }
   </script>
 
-  <!-- Tailwind CSS -->
+  <!-- Tailwind CSS & Lucide Icons -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
 
   <!-- PDF.js & pdf-lib -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -213,7 +212,7 @@
 
     .orio-download-btn {
       height: 42px;
-      padding: 0 16px;
+      padding: 0 18px;
       border-radius: 12px;
       background-color: #059669;
       color: #ffffff;
@@ -221,7 +220,7 @@
       font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
       white-space: nowrap;
       box-shadow: 0 4px 12px rgba(5, 150, 105, 0.35);
       transition: background-color 0.15s ease;
@@ -230,27 +229,6 @@
 
     .orio-download-btn:hover {
       background-color: #10b981;
-    }
-
-    .orio-word-btn {
-      height: 42px;
-      padding: 0 16px;
-      border-radius: 12px;
-      background-color: #2563eb;
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      white-space: nowrap;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
-      transition: background-color 0.15s ease;
-      flex-shrink: 0;
-    }
-
-    .orio-word-btn:hover {
-      background-color: #3b82f6;
     }
 
     /* Mobile-specific fixed sizing & sticky positioning */
@@ -293,9 +271,9 @@
         padding: 0 4px;
       }
 
-      .orio-download-btn, .orio-word-btn {
+      .orio-download-btn {
         height: 36px;
-        padding: 0 10px;
+        padding: 0 12px;
         font-size: 12px;
         border-radius: 10px;
       }
@@ -455,7 +433,7 @@
       background-color: rgba(37, 99, 235, 0.06) !important;
     }
   </style>
-  
+
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K94ZNMXV"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -470,38 +448,30 @@
   <input type="file" id="pdf-merge-input" accept="application/pdf,.pdf" class="hidden" multiple />
   <input type="file" id="image-upload-input" accept="image/png,image/jpeg,image/jpg,image/webp" class="hidden" />
 
-  <!-- Top Navigation Header -->
-  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200">
+  <!-- Top Navigation Bar (Matches Main OryoHub index.html) -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5 group">
-        <div class="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-sm group-hover:bg-blue-700 transition">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-          </svg>
-        </div>
-        <div>
-          <span class="font-extrabold text-lg tracking-tight text-slate-900">OrioHub</span>
-          <span class="font-semibold text-sm text-blue-600 ml-1">PDF Editor</span>
-        </div>
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center group">
+        <img src="assets/images/logo.svg" alt="OryoHub Logo" class="h-14 w-auto object-contain">
       </a>
 
-      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
-        <a href="#editor-workspace" class="hover:text-blue-600 transition">Workspace</a>
-        <a href="#features" class="hover:text-blue-600 transition">Features</a>
-        <a href="#faq" class="hover:text-blue-600 transition">FAQ</a>
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="index.html#tools-section" class="hover:text-indigo-600 transition">All Tools</a>
+        <a href="index.html#tools-section" class="hover:text-indigo-600 transition">Calculators</a>
+        <a href="index.html#tools-section" class="hover:text-indigo-600 transition">Converters</a>
+        <a href="index.html#tools-section" class="hover:text-indigo-600 transition">Generators</a>
+        <a href="index.html#tools-section" class="hover:text-indigo-600 transition">Checkers</a>
+        <a href="pages/about.html" class="hover:text-indigo-600 transition">About</a>
       </nav>
 
-      <div class="flex items-center gap-2.5">
-        <button type="button" id="header-sample-btn" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
-          Try Multi-Page Sample
-        </button>
-        <button type="button" id="header-upload-btn" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 shadow-sm transition">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
-          </svg>
-          Open PDF
-        </button>
-      </div>
+      <!-- Quick Search Shortcut Badge -->
+      <button type="button" onclick="window.location.href='index.html#searchInput'" class="flex items-center gap-2 text-xs font-medium text-slate-500 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-lg border border-slate-200 transition">
+        <i data-lucide="search" class="w-3.5 h-3.5"></i>
+        <span class="hidden sm:inline">Find a tool...</span>
+        <kbd class="hidden sm:inline-block bg-white px-1.5 py-0.5 text-[10px] font-semibold text-slate-400 rounded border border-slate-200">/</kbd>
+      </button>
     </div>
   </header>
 
@@ -541,7 +511,7 @@
   </section>
 
   <!-- Google AdSense Banner #1 -->
-  <aside aria-label="Advertisement" class="max-w-5xl mx-auto px-4 sm:px-6 mb-8 w-full min-h-[90px]">
+  <!-- <aside aria-label="Advertisement" class="max-w-5xl mx-auto px-4 sm:px-6 mb-8 w-full min-h-[90px]">
     <div class="w-full min-h-[90px] bg-white border border-slate-200/80 rounded-xl p-2 flex flex-col items-center justify-center overflow-hidden">
       <span class="text-[10px] uppercase tracking-wider text-slate-400 mb-1">Advertisement</span>
       <ins class="adsbygoogle"
@@ -551,8 +521,7 @@
            data-ad-format="auto"
            data-full-width-responsive="true"></ins>
     </div>
-  </aside>
-  
+  </aside> -->
 
   <!-- Interactive PDF Editor Workspace -->
   <main id="editor-workspace" class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8 pb-14">
@@ -621,20 +590,13 @@
             </div>
           </div>
 
-          <!-- Right Download CTAs (PDF & Word) -->
-          <div class="flex items-center gap-2 shrink-0">
-            <button type="button" id="export-pdf-btn" class="orio-download-btn">
+          <!-- Single Unified Download CTA -->
+          <div class="flex items-center shrink-0">
+            <button type="button" id="open-download-modal-btn" class="orio-download-btn" title="Rename and download your file">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
               </svg>
-              <span>Download PDF</span>
-            </button>
-
-            <button type="button" id="export-word-btn" class="orio-word-btn" title="Download document as Word file">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
-              </svg>
-              <span>Download Word</span>
+              <span>Download</span>
             </button>
           </div>
 
@@ -759,7 +721,7 @@
   </main>
 
   <!-- Google AdSense Banner #2 -->
-  <aside aria-label="Advertisement" class="max-w-5xl mx-auto px-4 sm:px-6 mb-12 w-full min-h-[90px]">
+  <!-- <aside aria-label="Advertisement" class="max-w-5xl mx-auto px-4 sm:px-6 mb-12 w-full min-h-[90px]">
     <div class="w-full min-h-[90px] bg-white border border-slate-200/80 rounded-xl p-2 flex flex-col items-center justify-center overflow-hidden">
       <span class="text-[10px] uppercase tracking-wider text-slate-400 mb-1">Advertisement</span>
       <ins class="adsbygoogle"
@@ -769,8 +731,7 @@
            data-ad-format="auto"
            data-full-width-responsive="true"></ins>
     </div>
-  </aside>
-  
+  </aside> -->
 
   <!-- Features Section -->
   <section id="features" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-slate-200">
@@ -811,8 +772,8 @@
     <h2 class="text-2xl font-extrabold text-slate-900 text-center mb-6">Frequently Asked Questions</h2>
     <div class="space-y-3">
       <details class="bg-white border border-slate-200 rounded-xl p-4" open>
-        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer">Is OrioHub PDF Editor completely free and private?</summary>
-        <p class="mt-2 text-xs sm:text-sm text-slate-600">Yes. OrioHub PDF Editor runs 100% locally inside your web browser. Your PDF files and images are never uploaded to any server.</p>
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer">Is OryoHub PDF Editor completely free and private?</summary>
+        <p class="mt-2 text-xs sm:text-sm text-slate-600">Yes. OryoHub PDF Editor runs 100% locally inside your web browser. Your PDF files and images are never uploaded to any server.</p>
       </details>
 
       <details class="bg-white border border-slate-200 rounded-xl p-4">
@@ -826,7 +787,7 @@
       </details>
 
       <details class="bg-white border border-slate-200 rounded-xl p-4">
-        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer">Does OrioHub PDF Editor work on mobile phones and tablets?</summary>
+        <summary class="font-bold text-sm sm:text-base text-slate-900 cursor-pointer">Does OryoHub PDF Editor work on mobile phones and tablets?</summary>
         <p class="mt-2 text-xs sm:text-sm text-slate-600">Yes. Mobile devices get crisp high-DPI rendering, pinch-to-zoom, and button-controlled positioning and sizing so scrolling never shifts your layout accidentally.</p>
       </details>
     </div>
@@ -834,9 +795,100 @@
 
   <!-- Footer -->
   <footer class="bg-white border-t border-slate-200 py-8 px-4 sm:px-6 text-center text-xs sm:text-sm text-slate-500">
-    <p class="font-semibold text-slate-700">OrioHub PDF Editor — <a href="https://pdf-editor.oriohub.com/" class="text-blue-600 hover:underline">pdf-editor.oriohub.com</a></p>
-    <p class="mt-1">© 2026 OrioHub. All processing occurs securely in your browser.</p>
+    <p class="font-semibold text-slate-700">OryoHub PDF Editor — <a href="https://oryohub.com/" class="text-indigo-600 hover:underline">oryohub.com</a></p>
+    <p class="mt-1">© <span id="year">2026</span> OryoHub. All processing occurs securely in your browser.</p>
   </footer>
+
+  <!-- Download Options Modal (Custom File Name + Format Selection) -->
+  <div id="download-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-2xl border border-slate-200 max-w-md w-full overflow-hidden">
+      <div class="px-5 py-4 bg-[#132245] text-white flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-300 flex items-center justify-center">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm">Download Document</h3>
+            <p class="text-[11px] text-slate-300">Customize file name &amp; export format</p>
+          </div>
+        </div>
+        <button type="button" id="close-download-modal-btn" class="text-slate-300 hover:text-white text-lg font-bold px-2" aria-label="Close">✕</button>
+      </div>
+
+      <div class="p-5 space-y-4">
+        <!-- File Name Input -->
+        <div>
+          <label for="download-filename-input" class="block text-xs font-bold text-slate-700 mb-1.5">File Name</label>
+          <div class="flex items-center rounded-xl border border-slate-300 bg-slate-50 focus-within:border-blue-600 focus-within:bg-white focus-within:ring-2 focus-within:ring-blue-600/20 overflow-hidden transition">
+            <input
+              type="text"
+              id="download-filename-input"
+              value="oryohub-edited-document"
+              placeholder="Enter file name"
+              class="w-full px-3.5 py-2.5 text-sm font-semibold text-slate-900 bg-transparent focus:outline-none"
+            />
+            <span id="download-ext-badge" class="px-3 py-2.5 text-xs font-mono font-bold text-slate-500 bg-slate-200/70 border-l border-slate-300 select-none">.pdf</span>
+          </div>
+        </div>
+
+        <!-- Format Selection Cards -->
+        <div>
+          <span class="block text-xs font-bold text-slate-700 mb-1.5">Choose Format</span>
+          <div class="grid grid-cols-2 gap-2" id="format-options-grid">
+            <button type="button" data-format="pdf" class="format-option-card text-left p-2.5 rounded-xl border-2 border-blue-600 bg-blue-50/60 transition">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-slate-900">PDF Document</span>
+                <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-blue-600 text-white">.PDF</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-1">Full layout, text &amp; images</p>
+            </button>
+
+            <button type="button" data-format="docx" class="format-option-card text-left p-2.5 rounded-xl border-2 border-slate-200 bg-white hover:border-blue-300 transition">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-slate-900">Word Document</span>
+                <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-700">.DOCX</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-1">Modern MS Word &amp; Docs</p>
+            </button>
+
+            <button type="button" data-format="doc" class="format-option-card text-left p-2.5 rounded-xl border-2 border-slate-200 bg-white hover:border-blue-300 transition">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-slate-900">Word Classic</span>
+                <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-700">.DOC</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-1">Legacy Word compatible</p>
+            </button>
+
+            <button type="button" data-format="txt" class="format-option-card text-left p-2.5 rounded-xl border-2 border-slate-200 bg-white hover:border-blue-300 transition">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-slate-900">Plain Text</span>
+                <span class="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-slate-200 text-slate-700">.TXT</span>
+              </div>
+              <p class="text-[11px] text-slate-500 mt-1">Clean extracted text only</p>
+            </button>
+          </div>
+        </div>
+
+        <!-- Output Preview -->
+        <div class="rounded-xl bg-slate-100 border border-slate-200 px-3 py-2 flex items-center justify-between text-xs">
+          <span class="text-slate-500 font-medium">Output file:</span>
+          <span id="download-preview-name" class="font-mono font-bold text-slate-800 truncate max-w-[240px]">oryohub-edited-document.pdf</span>
+        </div>
+      </div>
+
+      <div class="px-5 py-3.5 bg-slate-50 border-t border-slate-200 flex items-center justify-end gap-2">
+        <button type="button" id="cancel-download-btn" class="px-4 py-2 rounded-xl border border-slate-300 text-slate-700 text-xs font-semibold hover:bg-slate-100 transition">Cancel</button>
+        <button type="button" id="confirm-download-btn" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm inline-flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+          </svg>
+          <span>Save &amp; Download</span>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- Interactive Image Crop Modal -->
   <div id="crop-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6">
@@ -893,6 +945,9 @@
   <div id="toast-notification" class="fixed bottom-5 right-5 z-50 hidden bg-slate-900 text-white text-xs font-semibold px-4 py-2.5 rounded-xl shadow-lg border border-slate-700"></div>
 
   <script>
+    lucide.createIcons();
+    document.getElementById('year').textContent = new Date().getFullYear();
+
     pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
     function initAdSenseSlots() {
@@ -912,6 +967,8 @@
     const state = {
       pdfBytes: null,
       pdfJsDoc: null,
+      documentBaseName: 'oryohub-edited-document',
+      selectedExportFormat: 'pdf',
       totalPages: 1,
       currentPage: 1,
       scale: 1.0,
@@ -960,6 +1017,28 @@
 
     function generateId() {
       return 'ann_' + Math.random().toString(36).substring(2, 10) + Date.now().toString(36);
+    }
+
+    function sanitizeFileName(rawName) {
+      const cleaned = String(rawName || '')
+        .trim()
+        .replace(/\.(pdf|txt|doc|docx)$/i, '')
+        .replace(/[<>:"/\\|?*\x00-\x1F]/g, '-')
+        .replace(/\s+/g, '-')
+        .replace(/-+/g, '-')
+        .replace(/^-|-$/g, '');
+      return cleaned || 'oryohub-edited-document';
+    }
+
+    function triggerBlobDownload(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
     }
 
     async function extractPageTextMetrics(pageNum) {
@@ -1092,7 +1171,7 @@
       const pagesData = [
         {
           badge: 'PAGE 1 OF 3 • PROJECT PROPOSAL',
-          title: 'OrioHub Multi-Page PDF Sample',
+          title: 'OryoHub Multi-Page PDF Sample',
           subtitle: 'Edit text, insert & freely resize images, or crop graphics on every page.',
           body: [
             '1. Select "Add Text" in the toolbar and tap anywhere on this page to write.',
@@ -1109,7 +1188,7 @@
             '• Client-Side PDF Rendering & High-DPI Mobile Support',
             '• Custom Image Cropping & Free Dimension Resizing',
             '• Multi-Page Merging, Reordering & Blank Page Insertion',
-            '• Instant Vector PDF Download with Zero Server Uploads'
+            '• Instant Multi-Format Download (.PDF, .TXT, .DOC, .DOCX)'
           ]
         },
         {
@@ -1117,8 +1196,8 @@
           title: 'Authorized Sign-Off Sheet',
           subtitle: 'Place your signature image or approval stamp below.',
           body: [
-            'Prepared By: OrioHub Digital Studio (pdf-editor.oriohub.com)',
-            'Date: November 2026',
+            'Prepared By: OryoHub Digital Studio (oryohub.com)',
+            'Date: December 2026',
             '',
             'Signature / Stamp Area: [Insert & resize your signature image here]'
           ]
@@ -1141,7 +1220,7 @@
           cursorY -= 26;
         });
 
-        page.drawText('Generated locally by OrioHub PDF Editor • pdf-editor.oriohub.com', {
+        page.drawText('Generated locally by OryoHub PDF Editor • oryohub.com', {
           x: 45, y: 42, size: 9.5, font: fontReg, color: rgb(0.55, 0.6, 0.68)
         });
       });
@@ -1149,10 +1228,13 @@
       return await doc.save();
     }
 
-    async function loadPDFFromBytes(bytes, resetAnnotations = true) {
+    async function loadPDFFromBytes(bytes, resetAnnotations = true, fileName = null) {
       try {
         const cleanBytes = new Uint8Array(bytes);
         state.pdfBytes = cleanBytes;
+        if (fileName) {
+          state.documentBaseName = sanitizeFileName(fileName);
+        }
         state.pageTextItemsCache = {};
         state.pdfJsDoc = await pdfjsLib.getDocument({ data: new Uint8Array(cleanBytes) }).promise;
         state.totalPages = state.pdfJsDoc.numPages;
@@ -1658,7 +1740,7 @@
       window.addEventListener('mouseup', onMouseUp);
     }
 
-    // Canvas Tap/Click Handler (Works seamlessly on mobile touch & desktop click)
+    // Canvas Tap/Click Handler
     pdfStageWrapper.addEventListener('click', async (e) => {
       if (e.target !== pdfRenderCanvas && e.target !== annotationsLayer) return;
 
@@ -2268,7 +2350,7 @@
       if (!pdfFiles.length) return;
 
       const firstBuf = await pdfFiles[0].arrayBuffer();
-      await loadPDFFromBytes(firstBuf, true);
+      await loadPDFFromBytes(firstBuf, true, pdfFiles[0].name);
 
       for (let i = 1; i < pdfFiles.length; i++) {
         const extraBuf = await pdfFiles[i].arrayBuffer();
@@ -2281,9 +2363,6 @@
 
     document.getElementById('hero-upload-btn').addEventListener('click', (e) => {
       e.stopPropagation();
-      document.getElementById('pdf-upload-input').click();
-    });
-    document.getElementById('header-upload-btn').addEventListener('click', () => {
       document.getElementById('pdf-upload-input').click();
     });
     document.getElementById('hero-dropzone').addEventListener('click', () => {
@@ -2345,12 +2424,11 @@
       if (e) { e.preventDefault(); e.stopPropagation(); }
       showToast('Loading 3-page sample PDF...');
       const sampleBytes = await createSamplePDFBytes();
-      await loadPDFFromBytes(sampleBytes, true);
+      await loadPDFFromBytes(sampleBytes, true, 'oryohub-sample-document');
       document.getElementById('editor-workspace').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
     document.getElementById('loadSampleBtn').addEventListener('click', triggerLoadSamplePDF);
-    document.getElementById('header-sample-btn').addEventListener('click', triggerLoadSamplePDF);
 
     function hexToRgbNorm(hex) {
       const clean = hex.replace('#', '');
@@ -2362,132 +2440,388 @@
       };
     }
 
-    document.getElementById('export-pdf-btn').addEventListener('click', async () => {
+    function escapeXml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&apos;');
+    }
+
+    const crcTable = (() => {
+      const table = new Uint32Array(256);
+      for (let i = 0; i < 256; i++) {
+        let c = i;
+        for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+        table[i] = c >>> 0;
+      }
+      return table;
+    })();
+
+    function crc32(bytes) {
+      let crc = 0xffffffff;
+      for (let i = 0; i < bytes.length; i++) {
+        crc = crcTable[(crc ^ bytes[i]) & 0xff] ^ (crc >>> 8);
+      }
+      return (crc ^ 0xffffffff) >>> 0;
+    }
+
+    function buildZipBlob(entries) {
+      const encoder = new TextEncoder();
+      const localChunks = [];
+      const centralChunks = [];
+      let offset = 0;
+
+      for (const entry of entries) {
+        const nameBytes = encoder.encode(entry.name);
+        const dataBytes = typeof entry.data === 'string' ? encoder.encode(entry.data) : entry.data;
+        const checksum = crc32(dataBytes);
+
+        const localHeader = new Uint8Array(30 + nameBytes.length);
+        const lv = new DataView(localHeader.buffer);
+        lv.setUint32(0, 0x04034b50, true);
+        lv.setUint16(4, 20, true);
+        lv.setUint16(6, 0x0800, true);
+        lv.setUint16(8, 0, true);
+        lv.setUint16(10, 0, true);
+        lv.setUint16(12, 0, true);
+        lv.setUint32(14, checksum, true);
+        lv.setUint32(18, dataBytes.length, true);
+        lv.setUint32(22, dataBytes.length, true);
+        lv.setUint16(26, nameBytes.length, true);
+        lv.setUint16(28, 0, true);
+        localHeader.set(nameBytes, 30);
+
+        localChunks.push(localHeader, dataBytes);
+
+        const centralHeader = new Uint8Array(46 + nameBytes.length);
+        const cv = new DataView(centralHeader.buffer);
+        cv.setUint32(0, 0x02014b50, true);
+        cv.setUint16(4, 20, true);
+        cv.setUint16(6, 20, true);
+        cv.setUint16(8, 0x0800, true);
+        cv.setUint16(10, 0, true);
+        cv.setUint16(12, 0, true);
+        cv.setUint16(14, 0, true);
+        cv.setUint32(16, checksum, true);
+        cv.setUint32(20, dataBytes.length, true);
+        cv.setUint32(24, dataBytes.length, true);
+        cv.setUint16(28, nameBytes.length, true);
+        cv.setUint16(30, 0, true);
+        cv.setUint16(32, 0, true);
+        cv.setUint16(34, 0, true);
+        cv.setUint16(36, 0, true);
+        cv.setUint32(38, 0, true);
+        cv.setUint32(42, offset, true);
+        centralHeader.set(nameBytes, 46);
+
+        centralChunks.push(centralHeader);
+        offset += localHeader.length + dataBytes.length;
+      }
+
+      const centralSize = centralChunks.reduce((sum, arr) => sum + arr.length, 0);
+      const eocd = new Uint8Array(22);
+      const ev = new DataView(eocd.buffer);
+      ev.setUint32(0, 0x06054b50, true);
+      ev.setUint16(4, 0, true);
+      ev.setUint16(6, 0, true);
+      ev.setUint16(8, entries.length, true);
+      ev.setUint16(10, entries.length, true);
+      ev.setUint32(12, centralSize, true);
+      ev.setUint32(16, offset, true);
+      ev.setUint16(20, 0, true);
+
+      return new Blob([...localChunks, ...centralChunks, eocd], {
+        type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+      });
+    }
+
+    async function collectDocumentPagesData() {
+      const pagesData = [];
+      for (let p = 1; p <= state.totalPages; p++) {
+        const page = await state.pdfJsDoc.getPage(p);
+        const textContent = await page.getTextContent();
+        const pageText = textContent.items.map((i) => i.str).join(' ').replace(/\s+/g, ' ').trim();
+        const textAnns = state.annotations.filter((a) => a.page === p && a.type === 'text' && (a.text || '').trim());
+        pagesData.push({ pageNum: p, pageText, textAnns });
+      }
+      return pagesData;
+    }
+
+    async function exportAsPDF(baseName) {
       if (!state.pdfBytes) return;
       showToast('Building your PDF...');
 
-      try {
-        const { PDFDocument, StandardFonts, rgb } = PDFLib;
-        const pdfDoc = await PDFDocument.load(state.pdfBytes);
-        const fontReg = await pdfDoc.embedFont(StandardFonts.Helvetica);
-        const fontBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
-        const pages = pdfDoc.getPages();
+      const { PDFDocument, StandardFonts, rgb } = PDFLib;
+      const pdfDoc = await PDFDocument.load(state.pdfBytes);
+      const fontReg = await pdfDoc.embedFont(StandardFonts.Helvetica);
+      const fontBold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
+      const pages = pdfDoc.getPages();
 
-        for (const ann of state.annotations) {
-          const page = pages[ann.page - 1];
-          if (!page) continue;
-          const { height: pageH } = page.getSize();
+      for (const ann of state.annotations) {
+        const page = pages[ann.page - 1];
+        if (!page) continue;
+        const { height: pageH } = page.getSize();
 
-          if (ann.type === 'whiteout') {
-            page.drawRectangle({
-              x: ann.x,
-              y: pageH - ann.y - ann.height,
-              width: ann.width,
-              height: ann.height,
-              color: rgb(1, 1, 1)
+        if (ann.type === 'whiteout') {
+          page.drawRectangle({
+            x: ann.x,
+            y: pageH - ann.y - ann.height,
+            width: ann.width,
+            height: ann.height,
+            color: rgb(1, 1, 1)
+          });
+        } else if (ann.type === 'text') {
+          const c = hexToRgbNorm(ann.color || '#0f172a');
+          const lines = (ann.text || '').split('\n');
+          const usedFont = ann.bold ? fontBold : fontReg;
+          lines.forEach((line, idx) => {
+            page.drawText(line, {
+              x: ann.x + 4,
+              y: pageH - ann.y - ann.fontSize - idx * (ann.fontSize * 1.25),
+              size: ann.fontSize,
+              font: usedFont,
+              color: rgb(c.r, c.g, c.b)
             });
-          } else if (ann.type === 'text') {
-            const c = hexToRgbNorm(ann.color || '#0f172a');
-            const lines = (ann.text || '').split('\n');
-            const usedFont = ann.bold ? fontBold : fontReg;
-            lines.forEach((line, idx) => {
-              page.drawText(line, {
-                x: ann.x + 4,
-                y: pageH - ann.y - ann.fontSize - idx * (ann.fontSize * 1.25),
-                size: ann.fontSize,
-                font: usedFont,
-                color: rgb(c.r, c.g, c.b)
-              });
-            });
-          } else if (ann.type === 'image' && ann.dataUrl) {
-            const isPng = ann.dataUrl.startsWith('data:image/png');
-            const embeddedImg = isPng ? await pdfDoc.embedPng(ann.dataUrl) : await pdfDoc.embedJpg(ann.dataUrl);
-            page.drawImage(embeddedImg, {
-              x: ann.x,
-              y: pageH - ann.y - ann.height,
-              width: ann.width,
-              height: ann.height
-            });
-          }
+          });
+        } else if (ann.type === 'image' && ann.dataUrl) {
+          const isPng = ann.dataUrl.startsWith('data:image/png');
+          const embeddedImg = isPng ? await pdfDoc.embedPng(ann.dataUrl) : await pdfDoc.embedJpg(ann.dataUrl);
+          page.drawImage(embeddedImg, {
+            x: ann.x,
+            y: pageH - ann.y - ann.height,
+            width: ann.width,
+            height: ann.height
+          });
+        }
+      }
+
+      const outBytes = await pdfDoc.save();
+      triggerBlobDownload(new Blob([outBytes], { type: 'application/pdf' }), `${baseName}.pdf`);
+      showToast(`Downloaded ${baseName}.pdf`);
+    }
+
+    async function exportAsTXT(baseName) {
+      if (!state.pdfJsDoc) return;
+      showToast('Generating text file...');
+
+      const pagesData = await collectDocumentPagesData();
+      const blocks = pagesData.map((p) => {
+        const parts = [`--- Page ${p.pageNum} ---`];
+        if (p.pageText) parts.push(p.pageText);
+        if (p.textAnns.length) {
+          parts.push('Added / Edited Text:');
+          p.textAnns.forEach((a) => parts.push(a.text));
+        }
+        return parts.join('\n\n');
+      });
+
+      const txtContent = blocks.join('\n\n\n');
+      triggerBlobDownload(new Blob([txtContent], { type: 'text/plain;charset=utf-8' }), `${baseName}.txt`);
+      showToast(`Downloaded ${baseName}.txt`);
+    }
+
+    async function exportAsDOC(baseName) {
+      if (!state.pdfJsDoc) return;
+      showToast('Generating Word (.doc) file...');
+
+      let fullHtmlContent = `
+        <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+        <head>
+          <meta charset='utf-8'>
+          <title>${escapeXml(baseName)}</title>
+          <style>
+            body { font-family: 'Calibri', 'Arial', sans-serif; font-size: 11pt; color: #111827; line-height: 1.5; margin: 1in; }
+            h2 { color: #1e3a8a; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-top: 24px; }
+            p { margin-bottom: 12px; white-space: pre-wrap; }
+          </style>
+        </head>
+        <body>
+      `;
+
+      for (let p = 1; p <= state.totalPages; p++) {
+        const page = await state.pdfJsDoc.getPage(p);
+        const textContent = await page.getTextContent();
+        const pageAnns = state.annotations.filter((a) => a.page === p);
+
+        fullHtmlContent += `<h2>Page ${p}</h2>`;
+
+        const pageText = textContent.items.map((i) => i.str).join(' ');
+        if (pageText.trim()) {
+          fullHtmlContent += `<p>${pageText.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>`;
         }
 
-        const outBytes = await pdfDoc.save();
-        const blob = new Blob([outBytes], { type: 'application/pdf' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'oriohub-edited-document.pdf';
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        URL.revokeObjectURL(url);
-        showToast('Downloaded PDF successfully!');
-      } catch (err) {
-        showToast('Error exporting PDF.');
+        if (pageAnns.length > 0) {
+          fullHtmlContent += `<h3>Added / Edited Content (Page ${p}):</h3>`;
+          pageAnns.forEach((ann) => {
+            if (ann.type === 'text') {
+              fullHtmlContent += `<p style="color: ${ann.color}; font-weight: ${ann.bold ? 'bold' : 'normal'};">${(ann.text || '').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>`;
+            }
+          });
+        }
+
+        if (p < state.totalPages) {
+          fullHtmlContent += `<br clear="all" style="page-break-before:always;" />`;
+        }
+      }
+
+      fullHtmlContent += `</body></html>`;
+
+      triggerBlobDownload(new Blob(['\ufeff' + fullHtmlContent], { type: 'application/msword' }), `${baseName}.doc`);
+      showToast(`Downloaded ${baseName}.doc`);
+    }
+
+    async function exportAsDOCX(baseName) {
+      if (!state.pdfJsDoc) return;
+      showToast('Building Word (.docx) file...');
+
+      const pagesData = await collectDocumentPagesData();
+      const bodyXmlParts = [];
+
+      pagesData.forEach((p, idx) => {
+        bodyXmlParts.push(
+          `<w:p><w:pPr><w:spacing w:before="200" w:after="120"/></w:pPr><w:r><w:rPr><w:b/><w:color w:val="1E3A8A"/><w:sz w:val="28"/></w:rPr><w:t xml:space="preserve">Page ${p.pageNum}</w:t></w:r></w:p>`
+        );
+
+        if (p.pageText) {
+          bodyXmlParts.push(
+            `<w:p><w:pPr><w:spacing w:after="120"/></w:pPr><w:r><w:rPr><w:sz w:val="22"/></w:rPr><w:t xml:space="preserve">${escapeXml(p.pageText)}</w:t></w:r></w:p>`
+          );
+        }
+
+        p.textAnns.forEach((ann) => {
+          const hexColor = (ann.color || '#0f172a').replace('#', '').toUpperCase();
+          const halfPts = Math.max(8, Math.min(288, Math.round((ann.fontSize || 12) * 2)));
+          const lines = String(ann.text || '').split('\n');
+          lines.forEach((line) => {
+            bodyXmlParts.push(
+              `<w:p><w:pPr><w:spacing w:after="80"/></w:pPr><w:r><w:rPr>${ann.bold ? '<w:b/>' : ''}<w:color w:val="${hexColor}"/><w:sz w:val="${halfPts}"/></w:rPr><w:t xml:space="preserve">${escapeXml(line)}</w:t></w:r></w:p>`
+            );
+          });
+        });
+
+        if (idx < pagesData.length - 1) {
+          bodyXmlParts.push(`<w:p><w:r><w:br w:type="page"/></w:r></w:p>`);
+        }
+      });
+
+      const contentTypesXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
+  <Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>
+  <Default Extension="xml" ContentType="application/xml"/>
+  <Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>
+</Types>`;
+
+      const rootRelsXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>
+</Relationships>`;
+
+      const documentXml = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+  <w:body>
+    ${bodyXmlParts.join('\n    ')}
+    <w:sectPr>
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440"/>
+    </w:sectPr>
+  </w:body>
+</w:document>`;
+
+      const docxBlob = buildZipBlob([
+        { name: '[Content_Types].xml', data: contentTypesXml },
+        { name: '_rels/.rels', data: rootRelsXml },
+        { name: 'word/document.xml', data: documentXml }
+      ]);
+
+      triggerBlobDownload(docxBlob, `${baseName}.docx`);
+      showToast(`Downloaded ${baseName}.docx`);
+    }
+
+    // Download Modal Logic
+    const downloadModal = document.getElementById('download-modal');
+    const filenameInput = document.getElementById('download-filename-input');
+    const extBadge = document.getElementById('download-ext-badge');
+    const previewNameEl = document.getElementById('download-preview-name');
+
+    function updateDownloadModalUI() {
+      const cleanBase = sanitizeFileName(filenameInput.value);
+      const ext = state.selectedExportFormat;
+      extBadge.textContent = `.${ext}`;
+      previewNameEl.textContent = `${cleanBase}.${ext}`;
+
+      document.querySelectorAll('.format-option-card').forEach((card) => {
+        const isActive = card.dataset.format === ext;
+        const badge = card.querySelector('span.font-mono');
+        if (isActive) {
+          card.classList.add('border-blue-600', 'bg-blue-50/60');
+          card.classList.remove('border-slate-200', 'bg-white');
+          if (badge) {
+            badge.classList.add('bg-blue-600', 'text-white');
+            badge.classList.remove('bg-slate-200', 'text-slate-700');
+          }
+        } else {
+          card.classList.remove('border-blue-600', 'bg-blue-50/60');
+          card.classList.add('border-slate-200', 'bg-white');
+          if (badge) {
+            badge.classList.remove('bg-blue-600', 'text-white');
+            badge.classList.add('bg-slate-200', 'text-slate-700');
+          }
+        }
+      });
+    }
+
+    function openDownloadModal() {
+      filenameInput.value = state.documentBaseName || 'oryohub-edited-document';
+      updateDownloadModalUI();
+      downloadModal.classList.remove('hidden');
+      requestAnimationFrame(() => {
+        filenameInput.focus();
+        filenameInput.select();
+      });
+    }
+
+    function closeDownloadModal() {
+      downloadModal.classList.add('hidden');
+    }
+
+    document.getElementById('open-download-modal-btn').addEventListener('click', openDownloadModal);
+    document.getElementById('close-download-modal-btn').addEventListener('click', closeDownloadModal);
+    document.getElementById('cancel-download-btn').addEventListener('click', closeDownloadModal);
+
+    downloadModal.addEventListener('click', (e) => {
+      if (e.target === downloadModal) closeDownloadModal();
+    });
+
+    filenameInput.addEventListener('input', updateDownloadModalUI);
+    filenameInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        document.getElementById('confirm-download-btn').click();
       }
     });
 
-    // Download as Word (.doc) Handler
-    document.getElementById('export-word-btn').addEventListener('click', async () => {
-      if (!state.pdfJsDoc) return;
-      showToast('Extracting text to Word file...');
+    document.querySelectorAll('.format-option-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        state.selectedExportFormat = card.dataset.format;
+        updateDownloadModalUI();
+      });
+    });
+
+    document.getElementById('confirm-download-btn').addEventListener('click', async () => {
+      const cleanBase = sanitizeFileName(filenameInput.value);
+      state.documentBaseName = cleanBase;
+      const fmt = state.selectedExportFormat;
+      closeDownloadModal();
 
       try {
-        let fullHtmlContent = `
-          <html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
-          <head>
-            <meta charset='utf-8'>
-            <title>OrioHub Document Export</title>
-            <style>
-              body { font-family: 'Calibri', 'Arial', sans-serif; font-size: 11pt; color: #111827; line-height: 1.5; margin: 1in; }
-              h2 { color: #1e3a8a; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px; margin-top: 24px; }
-              p { margin-bottom: 12px; white-space: pre-wrap; }
-              .page-break { page-break-after: always; }
-            </style>
-          </head>
-          <body>
-        `;
-
-        for (let p = 1; p <= state.totalPages; p++) {
-          const page = await state.pdfJsDoc.getPage(p);
-          const textContent = await page.getTextContent();
-          const pageAnns = state.annotations.filter((a) => a.page === p);
-
-          fullHtmlContent += `<h2>Page ${p}</h2>`;
-
-          let pageText = textContent.items.map((i) => i.str).join(' ');
-          if (pageText.trim()) {
-            fullHtmlContent += `<p>${pageText.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>`;
-          }
-
-          if (pageAnns.length > 0) {
-            fullHtmlContent += `<h3>Added / Edited Content (Page ${p}):</h3>`;
-            pageAnns.forEach((ann) => {
-              if (ann.type === 'text') {
-                fullHtmlContent += `<p style="color: ${ann.color}; font-weight: ${ann.bold ? 'bold' : 'normal'};">${(ann.text || '').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p>`;
-              }
-            });
-          }
-
-          if (p < state.totalPages) {
-            fullHtmlContent += `<br clear="all" style="page-break-before:always;" />`;
-          }
-        }
-
-        fullHtmlContent += `</body></html>`;
-
-        const blob = new Blob(['\ufeff' + fullHtmlContent], { type: 'application/msword' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'oriohub-edited-document.doc';
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        URL.revokeObjectURL(url);
-        showToast('Downloaded Word document successfully!');
+        if (fmt === 'pdf') await exportAsPDF(cleanBase);
+        else if (fmt === 'txt') await exportAsTXT(cleanBase);
+        else if (fmt === 'doc') await exportAsDOC(cleanBase);
+        else if (fmt === 'docx') await exportAsDOCX(cleanBase);
       } catch (err) {
-        showToast('Error generating Word document.');
+        showToast('Error exporting file.');
       }
     });
 
@@ -2509,7 +2843,7 @@
 
     (async function initApp() {
       const initialBytes = await createSamplePDFBytes();
-      await loadPDFFromBytes(initialBytes, true);
+      await loadPDFFromBytes(initialBytes, true, 'oryohub-edited-document');
     })();
   </script>
 </body>
