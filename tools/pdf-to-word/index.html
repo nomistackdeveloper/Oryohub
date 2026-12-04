@@ -280,23 +280,40 @@
       background-color: #10b981;
     }
 
-    /* Mobile-specific fixed sizing & sticky positioning */
-    @media (max-width: 767px) {
+    /* Mobile & Tablet Two-Row Toolbar Layout (Desktop stays single-row at >= 1024px) */
+    @media (max-width: 1023px) {
       .orio-toolbar-dock {
         top: 64px;
         padding: 6px 8px;
       }
 
       .orio-pill-bar {
-        border-radius: 14px;
-        padding: 6px 10px;
+        border-radius: 16px;
+        padding: 8px;
+        gap: 8px;
+        flex-wrap: wrap;
+        overflow-x: visible;
+      }
+
+      .orio-pill-tools-row {
+        width: 100%;
+        justify-content: space-between;
+        gap: 4px;
+      }
+
+      .orio-pill-actions-row {
+        width: 100%;
+        justify-content: space-between;
         gap: 6px;
+        padding-top: 6px;
+        border-top: 1px solid rgba(148, 163, 184, 0.22);
       }
 
       .orio-tool-item {
-        min-width: 54px;
+        flex: 1 1 0;
+        min-width: 0;
         height: 44px;
-        padding: 3px 6px;
+        padding: 3px 4px;
         font-size: 10px;
         gap: 3px;
       }
@@ -322,15 +339,16 @@
 
       .orio-preview-btn, .orio-download-btn {
         height: 36px;
-        padding: 0 11px;
+        padding: 0 10px;
         font-size: 12px;
         border-radius: 10px;
+        gap: 5px;
       }
 
-      /* Keep contextual Move / Size / Font bar pinned right under the navy bar on mobile */
+      /* Keep contextual Move / Size / Font bar pinned right below the 2-row toolbar */
       #properties-bar {
         position: sticky;
-        top: 134px;
+        top: 168px;
         z-index: 34;
         box-shadow: 0 4px 10px -2px rgba(15, 23, 42, 0.08);
       }
@@ -595,7 +613,7 @@
         <div class="orio-pill-bar no-scrollbar">
 
           <!-- Left Vertical Icon-Over-Text Tools with Dividers -->
-          <div class="flex items-center gap-1 sm:gap-2 shrink-0">
+          <div class="orio-pill-tools-row flex items-center gap-1 sm:gap-2 shrink-0">
             <button type="button" data-tool="select" class="tool-btn orio-tool-item active-tool" title="Select & Inspect">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5" />
@@ -631,44 +649,45 @@
             </button>
           </div>
 
-          <!-- Center Circular Undo/Redo & Bordered Zoom Pill -->
-          <div class="flex items-center gap-2 shrink-0">
-            <button type="button" id="undo-btn" disabled class="orio-circle-btn" title="Undo (Ctrl+Z)">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h10a5 5 0 015 5v2M3 10l4-4m-4 4l4 4" />
-              </svg>
-            </button>
+          <!-- Center & Right Controls (Undo/Redo, Zoom, Preview & Download) -->
+          <div class="orio-pill-actions-row flex items-center gap-2 lg:gap-4 shrink-0">
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              <button type="button" id="undo-btn" disabled class="orio-circle-btn" title="Undo (Ctrl+Z)">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h10a5 5 0 015 5v2M3 10l4-4m-4 4l4 4" />
+                </svg>
+              </button>
 
-            <button type="button" id="redo-btn" disabled class="orio-circle-btn" title="Redo (Ctrl+Y)">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21 10H11a5 5 0 00-5 5v2m15-7l-4-4m4 4l-4 4" />
-              </svg>
-            </button>
+              <button type="button" id="redo-btn" disabled class="orio-circle-btn" title="Redo (Ctrl+Y)">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 10H11a5 5 0 00-5 5v2m15-7l-4-4m4 4l-4 4" />
+                </svg>
+              </button>
 
-            <div class="orio-zoom-pill">
-              <button type="button" id="zoom-out-btn" class="w-7 h-7 rounded-md text-sm font-bold text-slate-200 hover:bg-white/10 transition" title="Zoom Out">−</button>
-              <span id="zoom-level-label" class="px-1.5 text-xs font-semibold text-white">100%</span>
-              <button type="button" id="zoom-fit-btn" class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-blue-300 hover:bg-white/10 transition" title="Fit Page to Screen">Fit</button>
-              <button type="button" id="zoom-in-btn" class="w-7 h-7 rounded-md text-sm font-bold text-slate-200 hover:bg-white/10 transition" title="Zoom In">+</button>
+              <div class="orio-zoom-pill">
+                <button type="button" id="zoom-out-btn" class="w-7 h-7 rounded-md text-sm font-bold text-slate-200 hover:bg-white/10 transition" title="Zoom Out">−</button>
+                <span id="zoom-level-label" class="px-1.5 text-xs font-semibold text-white">100%</span>
+                <button type="button" id="zoom-fit-btn" class="px-1.5 py-0.5 rounded text-[10px] font-semibold text-blue-300 hover:bg-white/10 transition" title="Fit Page to Screen">Fit</button>
+                <button type="button" id="zoom-in-btn" class="w-7 h-7 rounded-md text-sm font-bold text-slate-200 hover:bg-white/10 transition" title="Zoom In">+</button>
+              </div>
             </div>
-          </div>
 
-          <!-- Right Preview & Single Download CTA -->
-          <div class="flex items-center gap-2 shrink-0">
-            <button type="button" id="preview-doc-btn" class="orio-preview-btn" title="Preview your document in PDF, DOC, TEXT, or DOCX format">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
-              </svg>
-              <span>Preview</span>
-            </button>
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              <button type="button" id="preview-doc-btn" class="orio-preview-btn" title="Preview your document in PDF, DOC, TEXT, or DOCX format">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+                <span>Preview</span>
+              </button>
 
-            <button type="button" id="open-download-modal-btn" class="orio-download-btn" title="Choose file name and format (PDF, Text, DOC, DOCX)">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-              </svg>
-              <span>Download</span>
-            </button>
+              <button type="button" id="open-download-modal-btn" class="orio-download-btn" title="Choose file name and format (PDF, Text, DOC, DOCX)">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span>Download</span>
+              </button>
+            </div>
           </div>
 
         </div>
